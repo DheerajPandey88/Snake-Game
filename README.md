@@ -25,7 +25,7 @@ A classic **Snake Game** built using **HTML, CSS, and JavaScript**. Playable dir
 - VS Code for development
 
 ## Screenshots 📸
-![Snake Game Screenshot](path-to-your-screenshot.png)
+![Snake Game Screenshot](https://github.com/DheerajPandey88/Snake-Game/blob/32479ecd1ddb0f817c392cad40b6e0c9370c7abb/snake.png)
 
 ## Contributing 🤝
 Feel free to fork the repository, suggest features, or submit bug fixes.
